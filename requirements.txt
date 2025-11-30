@@ -1,0 +1,4 @@
+faster-whisper==0.9.0
+onnxruntime
+pyav
+tk
